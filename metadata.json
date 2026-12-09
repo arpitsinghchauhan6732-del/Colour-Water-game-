@@ -1,0 +1,6 @@
+{
+  "name": "Color Water Sort",
+  "description": "A vibrant 2D liquid-sorting puzzle game with 1,000+ solvable levels, smooth pouring animations, daily rewards, and AdMob test integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
